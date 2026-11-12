@@ -34,40 +34,29 @@ The evaluated regression models are:
 ## Repository structure
 
 ```text
-AgNP_core_size_publication/
+agnp-core-size-preprocessing-tuning/
 ├── data/
-│   ├── 1-s2.0-S2001037024000333-mmc1.xlsx
-│   └── README.md
-├── outputs/
-│   ├── data_snapshots/
-│   ├── figures/
-│   ├── inverse_design/
-│   ├── json/
-│   ├── logs/
-│   ├── models/
-│   ├── predictions/
-│   ├── preprocessed_matrices/
-│   ├── snippets/
-│   ├── tables/
-│   └── README_reviewer_ready.md
+│   ├── README.md
+│   └── data_dictionary.csv
 ├── src/
 │   └── ag_np_core_size.py
-├── archive/
-│   ├── outputs.zip
-│   └── README.md
-├── manuscript/
-│   ├── manuscript_with_author_details.docx
-│   ├── manuscript_anonymous.docx
-│   └── cover_letter.docx
 ├── .gitignore
 ├── CITATION.cff
-├── environment.yml
 ├── LICENSE
-├── requirements.txt
-└── README.md
+├── README.md
+├── checksums.txt
+├── environment.yml
+└── requirements.txt
 ```
 
 If some folders are not included in a public GitHub release, they can be stored in a GitHub Release or Zenodo archive instead.
+
+The public GitHub repository contains the source code, dataset documentation, data dictionary, dependency specifications, and citation information. The original supplementary Excel dataset is not tracked in the GitHub repository and should be obtained from the source publication listed below.
+
+The generated computational outputs and reviewer-ready result archive are provided separately through the archived reproducibility package available at Zenodo: https://doi.org/10.5281/zenodo.22153591.
+
+The manuscript and journal submission documents are maintained separately and are not part of this code repository.
+
 
 ## Dataset source
 
