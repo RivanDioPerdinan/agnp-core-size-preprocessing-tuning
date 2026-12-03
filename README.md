@@ -53,7 +53,7 @@ If some folders are not included in a public GitHub release, they can be stored 
 
 The public GitHub repository contains the source code, dataset documentation, data dictionary, dependency specifications, and citation information. The original supplementary Excel dataset is not tracked in the GitHub repository and should be obtained from the source publication listed below.
 
-The generated computational outputs and reviewer-ready result archive are provided separately through the archived reproducibility package available at Zenodo: https://doi.org/10.5281/zenodo.22153591.
+The generated computational outputs and reviewer-ready result archive are provided separately through the archived reproducibility package available at Zenodo: https://doi.org/10.5281/zenodo.24150434.
 
 The manuscript and journal submission documents are maintained separately and are not part of this code repository.
 
